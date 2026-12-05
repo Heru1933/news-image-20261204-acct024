@@ -1,5 +1,11 @@
 # The World on One Day — Friday 4 December 2026
 
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/Heru1933/news-image-20261204-acct024/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/Heru1933/news-image-20261204-acct024/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
+Built for the [news-image-20261204 competition on make.fun](https://make.fun/c/news-image-20261204).
+
 One image summing up Friday 4 December 2026 in 42 hard-news stories.
 
 ## What's in the image
